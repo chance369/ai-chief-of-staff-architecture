@@ -10,12 +10,12 @@ By Chance Dite, [chancedite.com](https://chancedite.com), [@chancedite](https://
 
 One person, several projects, limited attention. Instead of one assistant that knows everything, I use:
 
-- **One chief of staff bot (Tiko)** that sees across projects, runs the daily brief, holds my own task list and coordinates.
-- **One bot per project**, each siloed to that project's accounts and files and reporting back to the chief of staff.
+- **One chief of staff bot (Tiko)** that manages the other chiefs. It sees across every project, runs the daily brief, holds my own task list, and coordinates the chiefs as one team spanning several products, services and my family life.
+- **One chief bot per project**, each running its own area (a product, a service or part of home life), siloed to that project's accounts and files and reporting back to the chief of staff.
 
 | Bot | Role |
 |---|---|
-| Tiko | Chief of staff. Daily brief, cross-project priorities, my own actions, the only bot allowed to coordinate across projects. |
+| Tiko | Chief of staff over the other chiefs. Manages the team across all projects, daily brief, cross-project priorities, my own actions, the only bot allowed to coordinate across projects. |
 | Solar Chief | Runs the operating side of a solar-services business. |
 | Metabolic Chief | Runs the operating side of a nutrition practice. |
 | Dean | Homeschool: lesson planning, pacing, progress logs. |
